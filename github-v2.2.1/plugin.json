@@ -1,0 +1,12 @@
+{
+  "name": "computer-use",
+  "displayName": "Computer Use (Windows Desktop)",
+  "description": "Safe, ultra-fast Windows desktop control (v2.1): multi-monitor remote-visible glowing overlay, Triple-ESC emergency brake + STOP pill, continuous Human-Input Auto-Yield, strict per-task app scope fence, harmless-update auto-postpone guard, resilient Muscle Memory macros + unrolled Flight Recorder, upscaled multi-language Windows OCR, and full-clipboard copy_from.",
+  "version": "2.2.1",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Show my Computer Use safety status and saved Muscle Memory shortcuts",
+    "Scan the active window with fast OCR and list all visible controls and coordinates",
+    "Check my Flight Recorder patterns and suggest new Muscle Memory shortcuts"
+  ]
+}
